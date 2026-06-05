@@ -8,18 +8,23 @@ import { Records } from "./components/Records";
 import { Settings } from "./components/Settings";
 import { Family } from "./components/Family";
 
-export const router = createBrowserRouter([
+export const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      Component: Root,
+      children: [
+        { index: true, Component: Onboarding },
+        { path: "home", Component: Home },
+        { path: "scan", Component: Scan },
+        { path: "document/:id", Component: DocumentDetail },
+        { path: "records", Component: Records },
+        { path: "settings", Component: Settings },
+        { path: "family", Component: Family },
+      ],
+    },
+  ],
   {
-    path: "/",
-    Component: Root,
-    children: [
-      { index: true, Component: Onboarding },
-      { path: "home", Component: Home },
-      { path: "scan", Component: Scan },
-      { path: "document/:id", Component: DocumentDetail },
-      { path: "records", Component: Records },
-      { path: "settings", Component: Settings },
-      { path: "family", Component: Family },
-    ],
-  },
-]);
+    basename: "/kacha",
+  }
+);
