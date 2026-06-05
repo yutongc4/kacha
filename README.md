@@ -16,7 +16,7 @@ KACHA is designed to make this process easier. The app presents important docume
 
 ## Live Demo
 
-https://yutongc4.github.io/kacha
+https://yutongc4.github.io/kacha/
 
 ## Key Features
 
