@@ -10,7 +10,7 @@ KACHA helps users scan documents, organize records, view summaries, understand n
 
 I created KACHA after observing how multilingual families often deal with important mail. In many immigrant households, parents or older adults may have limited English proficiency and often rely on their children or other family members to translate official letters for them.
 
-Documents such as IRS notices, medical bills, school letters, and utility bills can feel stressful or confusing. If these documents are ignored or misunderstood, families may miss deadlines, delay payments, or experience unnecessary anxiety.
+Documents such as government notices, medical bills, school letters, and utility bills can feel stressful or confusing. If these documents are ignored or misunderstood, families may miss deadlines, delay payments, or experience unnecessary anxiety.
 
 KACHA is designed to make this process easier. The app presents important document information in a simple, organized, and accessible way so users can quickly understand what a document means, how urgent it is, and what they need to do next.
 
